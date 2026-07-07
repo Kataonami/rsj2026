@@ -572,7 +572,7 @@ void PfrLowLevelControl::controlTimerCallback()
     const Eigen::Matrix<double, kGeneralizedDof, 1> generalized_velocity =
       generalized_task_jacobian.transpose() *
       damped_task_matrix.ldlt().solve(commanded_task_velocity);
-    base_velocity = generalized_velocity.head<kFloatingBaseDof>();
+    base_velocity = generalized_velocity.head<kFloatingBaseDof>(); // Should base_velocity be unknown?? I think it should be known.
     joint_velocity = generalized_velocity.tail<kRightArmDof>();
   } else {
     Eigen::Vector3d current_right_q;
