@@ -17,6 +17,9 @@ find_package(std_msgs REQUIRED)
 add_executable(pfr_low_level_control
   src/pfr_low_level_control.cpp
 )
+add_executable(floating_base_compensation_ik_dry_run
+  src/floating_base_compensation_ik_dry_run.cpp
+)
 
 ament_target_dependencies(pfr_low_level_control
   ament_index_cpp
@@ -29,8 +32,22 @@ ament_target_dependencies(pfr_low_level_control
 target_link_libraries(pfr_low_level_control
   pinocchio::pinocchio
 )
+ament_target_dependencies(floating_base_compensation_ik_dry_run
+  ament_index_cpp
+  geometry_msgs
+  rclcpp
+  sensor_msgs
+  std_msgs
+)
+
+target_link_libraries(floating_base_compensation_ik_dry_run
+  pinocchio::pinocchio
+)
 
 target_compile_definitions(pfr_low_level_control PRIVATE
+  COAL_DISABLE_HPP_FCL_WARNINGS
+)
+target_compile_definitions(floating_base_compensation_ik_dry_run PRIVATE
   COAL_DISABLE_HPP_FCL_WARNINGS
 )
 
@@ -40,8 +57,11 @@ target_include_directories(pfr_low_level_control PUBLIC
 )
 
 target_compile_features(pfr_low_level_control PUBLIC cxx_std_17)
+target_compile_features(floating_base_compensation_ik_dry_run PUBLIC cxx_std_17)
 
-install(TARGETS pfr_low_level_control
+install(TARGETS
+  pfr_low_level_control
+  floating_base_compensation_ik_dry_run
   DESTINATION lib/${PROJECT_NAME}
 )
 

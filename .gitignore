@@ -2,6 +2,11 @@
 /build/
 /install/
 /log/
+/results/
+/rosbag/
+/rosbag_eval/
+*.db3
+*.mcap
 
 # CMake generated files
 CMakeCache.txt
@@ -35,3 +40,11 @@ env/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+
+# Large experimental data
+rosbag/
+*.db3
+*.mcap
+*.bag
+*.sqlite3

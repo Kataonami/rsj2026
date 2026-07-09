@@ -1,0 +1,336 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.35
+      Cell Size: 0.1
+      Class: rviz_default_plugins/Grid
+      Color: 120; 120; 120
+      Enabled: true
+      Line Style:
+        Line Width: 0.01
+        Value: Lines
+      Name: World XY Grid
+      Plane: XY
+      Plane Cell Count: 30
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Frame Timeout: 15
+      Frames:
+        All Enabled: true
+      Marker Scale: 0.25
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+      Update Interval: 0
+      Value: true
+    - Alpha: 1
+      Class: rviz_default_plugins/RobotModel
+      Collision Enabled: false
+      Description File: ""
+      Description Source: Topic
+      Description Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /robot_description
+      Enabled: true
+      Name: Selected IK RobotModel
+      TF Prefix: ""
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+    - Alpha: 0.35
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 40; 220; 60
+      Enabled: true
+      Line Style: Lines
+      Line Width: 0.01
+      Name: Reference EE Path
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Pose Color: 40; 220; 60
+      Pose Style: None
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/reference_ee_path
+      Value: true
+    - Alpha: 0.6
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 30; 90; 255
+      Enabled: true
+      Line Style: Lines
+      Line Width: 0.015
+      Name: Selected IK EE Path
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Pose Color: 30; 90; 255
+      Pose Style: None
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/selected_ee_path
+      Value: true
+    - Alpha: 0.35
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 240; 30; 25
+      Enabled: true
+      Line Style: Lines
+      Line Width: 0.01
+      Name: Fixed-Base IK EE Path
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Pose Color: 240; 30; 25
+      Pose Style: None
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/fixed_base_ik_ee_path
+      Value: true
+    - Alpha: 0.35
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 30; 90; 255
+      Enabled: true
+      Line Style: Lines
+      Line Width: 0.01
+      Name: Base-Compensation IK EE Path
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Pose Color: 30; 90; 255
+      Pose Style: None
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/base_compensation_ik_ee_path
+      Value: true
+    - Alpha: 0.35
+      Buffer Length: 1
+      Class: rviz_default_plugins/Path
+      Color: 240; 200; 30
+      Enabled: true
+      Line Style: Lines
+      Line Width: 0.01
+      Name: Base Path
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Pose Color: 240; 200; 30
+      Pose Style: None
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/base_path
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Reference EE Line
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/reference_ee_line
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Selected IK EE Line
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/selected_ee_line
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Fixed-Base IK EE Line
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/fixed_base_ik_ee_line
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Base-Compensation IK EE Line
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/base_compensation_ik_ee_line
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Base Line
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/base_line
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Current Reference Point
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/current_reference_point
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Current Selected EE Point
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/current_ee_point
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Current Fixed EE Point
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/current_fixed_ee_point
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Current Compensation EE Point
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/current_compensation_ee_point
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Current Base Point
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/current_base_point
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Selected Robot Markers
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/selected_robot_markers
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Fixed Robot Markers
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/fixed_robot_markers
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Compensation Robot Markers
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/compensation_robot_markers
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Reference Markers
+      Topic:
+        Depth: 10
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/reference_markers
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Trajectory Markers
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /sim/trajectory_markers
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 30; 30; 30
+    Fixed Frame: world
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.3
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Name: Current View
+      Pitch: 1.35
+      Target Frame: <Fixed Frame>
+      Yaw: 0.8
+    Saved: ~
+Window Geometry:
+  Height: 900
+  Width: 1400
+  X: 80
+  Y: 60
