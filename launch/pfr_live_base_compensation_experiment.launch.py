@@ -27,6 +27,8 @@ def generate_launch_description():
     position_gain_y = LaunchConfiguration("position_gain_y")
     circle_radius_m = LaunchConfiguration("circle_radius_m")
     circle_duration_s = LaunchConfiguration("circle_duration_s")
+    trajectory_publish_rate_hz = LaunchConfiguration("trajectory_publish_rate_hz")
+    compute_rate_hz = LaunchConfiguration("compute_rate_hz")
     trajectory_time_scaling_type = LaunchConfiguration("trajectory_time_scaling_type")
     use_planar_projection = LaunchConfiguration("use_planar_projection")
     start_mocap_converter = LaunchConfiguration("start_mocap_converter")
@@ -92,7 +94,7 @@ def generate_launch_description():
         output="screen",
         parameters=[{
             "use_sim_time": use_sim_time,
-            "trajectory_publish_rate_hz": 20.0,
+            "trajectory_publish_rate_hz": trajectory_publish_rate_hz,
             "base_pose_topic": base_pose_topic,
             "circle_radius_m": circle_radius_m,
             "circle_duration_s": circle_duration_s,
@@ -119,6 +121,7 @@ def generate_launch_description():
             "ik_mode": ik_mode,
             "max_joint_velocity_rad_s": max_joint_velocity_rad_s,
             "input_timeout_s": input_timeout_s,
+            "compute_rate_hz": compute_rate_hz,
             "use_yaw_control": use_yaw_control,
             "yaw_gain": yaw_gain,
             "position_gain_x": position_gain_x,
@@ -187,6 +190,8 @@ def generate_launch_description():
         DeclareLaunchArgument("position_gain_y", default_value="0.5"),
         DeclareLaunchArgument("circle_radius_m", default_value="0.03"),
         DeclareLaunchArgument("circle_duration_s", default_value="120.0"),
+        DeclareLaunchArgument("trajectory_publish_rate_hz", default_value="20.0"),
+        DeclareLaunchArgument("compute_rate_hz", default_value="50.0"),
         DeclareLaunchArgument("trajectory_time_scaling_type", default_value="quintic"),
         DeclareLaunchArgument("use_planar_projection", default_value="true"),
         DeclareLaunchArgument(
